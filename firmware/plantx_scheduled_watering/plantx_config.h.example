@@ -1,0 +1,16 @@
+#pragma once
+
+// Copy this file to plantx_config.h in the same folder, then fill in the
+// Wi-Fi and Firebase values. Do not commit plantx_config.h.
+#define PLANTX_WIFI_SSID "YOUR_WIFI_NAME"
+#define PLANTX_WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+#define PLANTX_FIREBASE_API_KEY "YOUR_FIREBASE_WEB_API_KEY"
+#define PLANTX_FIREBASE_USER_EMAIL "YOUR_DEVICE_AUTH_EMAIL"
+#define PLANTX_FIREBASE_USER_PASSWORD "YOUR_DEVICE_AUTH_PASSWORD"
+#define PLANTX_DATABASE_URL "https://plantx-database-default-rtdb.asia-southeast1.firebasedatabase.app"
+
+// Leave unconfigured until you identify the relay input GPIO and polarity.
+// Use a numeric GPIO for PLANTX_RELAY_GPIO and HIGH or LOW for the active level.
+#define PLANTX_RELAY_GPIO -1
+#define PLANTX_RELAY_ACTIVE_LEVEL -1

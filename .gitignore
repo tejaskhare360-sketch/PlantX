@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+app/google-services.json
+google-services.json
+secrets.h
+firmware/plantx_scheduled_watering/plantx_config.h
